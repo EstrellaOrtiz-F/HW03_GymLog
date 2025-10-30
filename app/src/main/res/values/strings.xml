@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">HW04_Gymlog_V3.0.0</string>
+    <string name="exercise">Exercise</string>
+    <string name="enter_an_exercise">Enter an Exercise</string>
+    <string name="string_weight">\@string/weight</string>
+    <string name="weight" />
+    <string name="enter_Reps" />
+    <string name="string_enter_reps">\@string/enter_reps</string>
+    <string name="enter_reps" />
+    <string name="enter_a_weight" />
+    <string name="string_enter_a_weight">\@string/enter_a_weight</string>
+    <string name="reps" />
+    <string name="log" />
 </resources>
