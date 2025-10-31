@@ -11,4 +11,9 @@
     <string name="string_enter_a_weight">\@string/enter_a_weight</string>
     <string name="reps" />
     <string name="log" />
+    <string name="nothing_to_show_time_to_hit_the_gym">Nothing to show,time to hit the gym!</string>
+    <string name="login_welcome">Welcome to the GymLog.\nPlease Sign in.</string>
+    <string name="username">Username</string>
+    <string name="password">password</string>
+    <string name="login">Login!</string>
 </resources>
